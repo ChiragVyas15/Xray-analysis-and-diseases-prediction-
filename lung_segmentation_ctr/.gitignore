@@ -1,0 +1,30 @@
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Environments
+venv/
+env/
+ENV/
+.venv
+
+# Datasets & Large Data Directories
+chexmask datset and model/
+chexpert_700_images/
+data/
+test/
+test_segregation_output/
+segregated_output/
+sample_outputs/
+
+# Large Model Checkpoint Files (>100MB GitHub limit)
+models/*.keras
+*.pth
+*.pt
+*.h5
+
+# Temporary & Local Outputs
+outputs/temp/
+.DS_Store

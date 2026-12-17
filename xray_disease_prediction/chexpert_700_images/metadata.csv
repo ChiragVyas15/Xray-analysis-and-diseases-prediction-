@@ -1,0 +1,701 @@
+label,filename,dataset,split,original_path,age,sex_code,view_code,ap_pa_code,label_value
+Atelectasis,Atelectasis/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00007/study1/view1_frontal.jpg,69,0,0,0,present
+Atelectasis,Atelectasis/002_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00007/study2/view1_frontal.jpg,69,0,0,0,present
+Atelectasis,Atelectasis/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00009/study1/view1_frontal.jpg,76,0,0,1,present
+Atelectasis,Atelectasis/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study12/view1_frontal.jpg,19,1,0,0,present
+Atelectasis,Atelectasis/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study4/view1_frontal.jpg,50,1,0,0,present
+Atelectasis,Atelectasis/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study3/view1_frontal.jpg,46,1,0,0,present
+Atelectasis,Atelectasis/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study8/view1_frontal.jpg,67,0,0,1,present
+Atelectasis,Atelectasis/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study7/view1_frontal.jpg,67,0,0,0,present
+Atelectasis,Atelectasis/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00024/study2/view1_frontal.jpg,78,1,0,1,present
+Atelectasis,Atelectasis/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00024/study1/view1_frontal.jpg,78,1,0,0,present
+Atelectasis,Atelectasis/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00025/study2/view1_frontal.jpg,64,0,0,1,present
+Atelectasis,Atelectasis/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00026/study1/view1_frontal.jpg,42,1,0,1,present
+Atelectasis,Atelectasis/013_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00027/study1/view1_frontal.jpg,56,0,0,1,present
+Atelectasis,Atelectasis/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00028/study2/view1_frontal.jpg,71,0,0,0,present
+Atelectasis,Atelectasis/015_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00031/study2/view1_frontal.jpg,88,0,0,0,present
+Atelectasis,Atelectasis/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00038/study1/view1_frontal.jpg,78,0,0,0,present
+Atelectasis,Atelectasis/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00038/study2/view1_frontal.jpg,78,0,0,0,present
+Atelectasis,Atelectasis/018_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study3/view1_frontal.jpg,37,1,0,0,present
+Atelectasis,Atelectasis/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study2/view1_frontal.jpg,37,1,0,0,present
+Atelectasis,Atelectasis/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study6/view1_frontal.jpg,49,1,0,1,present
+Atelectasis,Atelectasis/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study2/view1_frontal.jpg,49,1,0,0,present
+Atelectasis,Atelectasis/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study1/view1_frontal.jpg,49,1,0,0,present
+Atelectasis,Atelectasis/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00045/study1/view1_frontal.jpg,69,1,0,1,present
+Atelectasis,Atelectasis/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00046/study4/view1_frontal.jpg,90,1,0,0,present
+Atelectasis,Atelectasis/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00055/study3/view1_frontal.jpg,43,1,0,0,present
+Atelectasis,Atelectasis/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00056/study1/view1_frontal.jpg,88,0,0,0,present
+Atelectasis,Atelectasis/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00062/study1/view1_frontal.jpg,66,0,0,0,present
+Atelectasis,Atelectasis/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00062/study2/view1_frontal.jpg,66,0,0,0,present
+Atelectasis,Atelectasis/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00062/study4/view1_frontal.jpg,66,0,0,0,present
+Atelectasis,Atelectasis/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study18/view1_frontal.jpg,63,0,0,0,present
+Atelectasis,Atelectasis/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study20/view1_frontal.jpg,63,0,0,0,present
+Atelectasis,Atelectasis/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study39/view1_frontal.jpg,63,0,0,0,present
+Atelectasis,Atelectasis/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00080/study4/view1_frontal.jpg,75,0,0,0,present
+Atelectasis,Atelectasis/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00080/study3/view1_frontal.jpg,75,0,0,0,present
+Atelectasis,Atelectasis/035_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00090/study1/view1_frontal.jpg,23,0,0,1,present
+Atelectasis,Atelectasis/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00092/study3/view1_frontal.jpg,31,0,0,0,present
+Atelectasis,Atelectasis/037_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00092/study1/view1_frontal.jpg,31,0,0,0,present
+Atelectasis,Atelectasis/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00098/study1/view1_frontal.jpg,53,1,0,0,present
+Atelectasis,Atelectasis/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00098/study2/view1_frontal.jpg,53,1,0,0,present
+Atelectasis,Atelectasis/040_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00098/study3/view1_frontal.jpg,53,1,0,0,present
+Atelectasis,Atelectasis/041_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00100/study7/view1_frontal.jpg,64,1,0,0,present
+Atelectasis,Atelectasis/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00100/study2/view1_frontal.jpg,64,1,0,0,present
+Atelectasis,Atelectasis/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00109/study1/view1_frontal.jpg,49,0,0,0,present
+Atelectasis,Atelectasis/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00113/study2/view1_frontal.jpg,78,0,0,0,present
+Atelectasis,Atelectasis/045_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00116/study3/view1_frontal.jpg,51,1,0,1,present
+Atelectasis,Atelectasis/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00119/study5/view1_frontal.jpg,40,1,0,0,present
+Atelectasis,Atelectasis/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00122/study3/view1_frontal.jpg,72,1,0,1,present
+Atelectasis,Atelectasis/048_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00122/study4/view1_frontal.jpg,72,1,0,0,present
+Atelectasis,Atelectasis/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00124/study7/view1_frontal.jpg,50,1,0,1,present
+Atelectasis,Atelectasis/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00124/study2/view1_frontal.jpg,42,1,0,0,present
+Cardiomegaly,Cardiomegaly/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00007/study1/view1_frontal.jpg,69,0,0,0,present
+Cardiomegaly,Cardiomegaly/002_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00009/study1/view1_frontal.jpg,76,0,0,1,present
+Cardiomegaly,Cardiomegaly/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study12/view1_frontal.jpg,19,1,0,0,present
+Cardiomegaly,Cardiomegaly/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study4/view1_frontal.jpg,50,1,0,0,present
+Cardiomegaly,Cardiomegaly/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study8/view1_frontal.jpg,67,0,0,1,present
+Cardiomegaly,Cardiomegaly/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00043/study2/view1_frontal.jpg,42,0,0,0,present
+Cardiomegaly,Cardiomegaly/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00043/study3/view1_frontal.jpg,42,0,0,0,present
+Cardiomegaly,Cardiomegaly/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study7/view1_frontal.jpg,49,1,0,1,present
+Cardiomegaly,Cardiomegaly/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study6/view1_frontal.jpg,49,1,0,1,present
+Cardiomegaly,Cardiomegaly/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study1/view1_frontal.jpg,49,1,0,0,present
+Cardiomegaly,Cardiomegaly/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study4/view1_frontal.jpg,49,1,0,0,present
+Cardiomegaly,Cardiomegaly/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00047/study1/view1_frontal.jpg,64,0,0,0,present
+Cardiomegaly,Cardiomegaly/013_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00047/study2/view1_frontal.jpg,64,0,0,0,present
+Cardiomegaly,Cardiomegaly/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00047/study3/view1_frontal.jpg,64,0,0,0,present
+Cardiomegaly,Cardiomegaly/015_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00047/study4/view1_frontal.jpg,64,0,0,0,present
+Cardiomegaly,Cardiomegaly/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00056/study4/view1_frontal.jpg,88,0,0,0,present
+Cardiomegaly,Cardiomegaly/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00061/study2/view1_frontal.jpg,90,0,0,1,present
+Cardiomegaly,Cardiomegaly/018_view2_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00061/study2/view2_frontal.jpg,90,0,0,1,present
+Cardiomegaly,Cardiomegaly/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00061/study5/view1_frontal.jpg,90,0,0,0,present
+Cardiomegaly,Cardiomegaly/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00063/study2/view1_frontal.jpg,69,1,0,0,present
+Cardiomegaly,Cardiomegaly/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study47/view1_frontal.jpg,63,0,0,0,present
+Cardiomegaly,Cardiomegaly/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study10/view1_frontal.jpg,63,0,0,0,present
+Cardiomegaly,Cardiomegaly/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study45/view1_frontal.jpg,63,0,0,0,present
+Cardiomegaly,Cardiomegaly/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00080/study4/view1_frontal.jpg,75,0,0,0,present
+Cardiomegaly,Cardiomegaly/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00080/study5/view1_frontal.jpg,75,0,0,0,present
+Cardiomegaly,Cardiomegaly/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00080/study3/view1_frontal.jpg,75,0,0,0,present
+Cardiomegaly,Cardiomegaly/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00080/study6/view1_frontal.jpg,75,0,0,0,present
+Cardiomegaly,Cardiomegaly/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00085/study3/view1_frontal.jpg,89,0,0,0,present
+Cardiomegaly,Cardiomegaly/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00085/study4/view1_frontal.jpg,89,0,0,0,present
+Cardiomegaly,Cardiomegaly/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00085/study2/view1_frontal.jpg,89,0,0,0,present
+Cardiomegaly,Cardiomegaly/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00087/study2/view1_frontal.jpg,53,0,0,0,present
+Cardiomegaly,Cardiomegaly/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00108/study1/view1_frontal.jpg,85,0,0,1,present
+Cardiomegaly,Cardiomegaly/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00111/study1/view1_frontal.jpg,72,1,0,1,present
+Cardiomegaly,Cardiomegaly/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00119/study2/view1_frontal.jpg,40,1,0,0,present
+Cardiomegaly,Cardiomegaly/035_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00124/study2/view1_frontal.jpg,42,1,0,0,present
+Cardiomegaly,Cardiomegaly/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00128/study15/view1_frontal.jpg,59,1,0,0,present
+Cardiomegaly,Cardiomegaly/037_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00130/study1/view1_frontal.jpg,81,0,0,1,present
+Cardiomegaly,Cardiomegaly/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00132/study2/view1_frontal.jpg,61,1,0,1,present
+Cardiomegaly,Cardiomegaly/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00136/study1/view1_frontal.jpg,90,0,0,1,present
+Cardiomegaly,Cardiomegaly/040_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00136/study2/view1_frontal.jpg,90,0,0,0,present
+Cardiomegaly,Cardiomegaly/041_view2_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00136/study2/view2_frontal.jpg,90,0,0,0,present
+Cardiomegaly,Cardiomegaly/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00136/study3/view1_frontal.jpg,90,0,0,0,present
+Cardiomegaly,Cardiomegaly/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00139/study4/view1_frontal.jpg,63,0,0,1,present
+Cardiomegaly,Cardiomegaly/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00139/study1/view1_frontal.jpg,55,0,0,0,present
+Cardiomegaly,Cardiomegaly/045_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00139/study2/view1_frontal.jpg,55,0,0,0,present
+Cardiomegaly,Cardiomegaly/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00145/study1/view1_frontal.jpg,59,0,0,1,present
+Cardiomegaly,Cardiomegaly/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00151/study5/view1_frontal.jpg,83,0,0,0,present
+Cardiomegaly,Cardiomegaly/048_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00153/study1/view1_frontal.jpg,56,0,0,0,present
+Cardiomegaly,Cardiomegaly/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00178/study4/view1_frontal.jpg,81,0,0,1,present
+Cardiomegaly,Cardiomegaly/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00178/study5/view1_frontal.jpg,86,0,0,1,present
+Consolidation,Consolidation/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study2/view1_frontal.jpg,19,1,0,0,present
+Consolidation,Consolidation/002_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00016/study1/view1_frontal.jpg,54,1,0,1,present
+Consolidation,Consolidation/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study3/view1_frontal.jpg,46,1,0,0,present
+Consolidation,Consolidation/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00026/study1/view1_frontal.jpg,42,1,0,1,present
+Consolidation,Consolidation/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00061/study4/view1_frontal.jpg,90,0,0,0,present
+Consolidation,Consolidation/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00062/study4/view1_frontal.jpg,66,0,0,0,present
+Consolidation,Consolidation/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00063/study3/view1_frontal.jpg,70,1,0,1,present
+Consolidation,Consolidation/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00067/study3/view1_frontal.jpg,56,1,0,1,present
+Consolidation,Consolidation/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study41/view1_frontal.jpg,63,0,0,0,present
+Consolidation,Consolidation/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study42/view1_frontal.jpg,63,0,0,0,present
+Consolidation,Consolidation/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study39/view1_frontal.jpg,63,0,0,0,present
+Consolidation,Consolidation/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00075/study2/view1_frontal.jpg,80,1,0,0,present
+Consolidation,Consolidation/013_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00075/study3/view1_frontal.jpg,80,1,0,0,present
+Consolidation,Consolidation/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00081/study1/view1_frontal.jpg,50,0,0,0,present
+Consolidation,Consolidation/015_view2_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00081/study1/view2_frontal.jpg,50,0,0,0,present
+Consolidation,Consolidation/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00086/study1/view1_frontal.jpg,77,1,0,0,present
+Consolidation,Consolidation/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00094/study1/view1_frontal.jpg,77,1,0,0,present
+Consolidation,Consolidation/018_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00095/study1/view1_frontal.jpg,89,0,0,0,present
+Consolidation,Consolidation/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00100/study10/view1_frontal.jpg,64,1,0,0,present
+Consolidation,Consolidation/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00112/study1/view1_frontal.jpg,35,0,0,1,present
+Consolidation,Consolidation/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00114/study10/view1_frontal.jpg,55,0,0,0,present
+Consolidation,Consolidation/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00114/study9/view1_frontal.jpg,55,0,0,0,present
+Consolidation,Consolidation/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00114/study3/view1_frontal.jpg,55,0,0,0,present
+Consolidation,Consolidation/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00114/study8/view1_frontal.jpg,55,0,0,0,present
+Consolidation,Consolidation/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00122/study8/view1_frontal.jpg,72,1,0,0,present
+Consolidation,Consolidation/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00122/study2/view1_frontal.jpg,72,1,0,0,present
+Consolidation,Consolidation/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00128/study16/view1_frontal.jpg,59,1,0,0,present
+Consolidation,Consolidation/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00128/study13/view1_frontal.jpg,59,1,0,0,present
+Consolidation,Consolidation/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00128/study23/view1_frontal.jpg,61,1,0,0,present
+Consolidation,Consolidation/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00138/study5/view1_frontal.jpg,61,0,0,1,present
+Consolidation,Consolidation/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00140/study9/view1_frontal.jpg,66,1,0,0,present
+Consolidation,Consolidation/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00140/study2/view1_frontal.jpg,62,1,0,0,present
+Consolidation,Consolidation/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00140/study13/view1_frontal.jpg,68,1,0,0,present
+Consolidation,Consolidation/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00146/study8/view1_frontal.jpg,74,1,0,0,present
+Consolidation,Consolidation/035_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study1/view1_frontal.jpg,52,0,0,0,present
+Consolidation,Consolidation/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00150/study3/view1_frontal.jpg,61,0,0,0,present
+Consolidation,Consolidation/037_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00155/study4/view1_frontal.jpg,66,1,0,0,present
+Consolidation,Consolidation/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00168/study2/view1_frontal.jpg,30,0,0,0,present
+Consolidation,Consolidation/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00169/study2/view1_frontal.jpg,61,0,0,0,present
+Consolidation,Consolidation/040_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00171/study2/view1_frontal.jpg,90,0,0,0,present
+Consolidation,Consolidation/041_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00171/study6/view1_frontal.jpg,90,0,0,0,present
+Consolidation,Consolidation/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00171/study7/view1_frontal.jpg,90,0,0,0,present
+Consolidation,Consolidation/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00171/study3/view1_frontal.jpg,90,0,0,0,present
+Consolidation,Consolidation/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00171/study5/view1_frontal.jpg,90,0,0,0,present
+Consolidation,Consolidation/045_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00210/study19/view1_frontal.jpg,53,0,0,0,present
+Consolidation,Consolidation/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00210/study13/view1_frontal.jpg,53,0,0,0,present
+Consolidation,Consolidation/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00210/study6/view1_frontal.jpg,48,0,0,0,present
+Consolidation,Consolidation/048_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00237/study1/view1_frontal.jpg,33,0,0,0,present
+Consolidation,Consolidation/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00237/study17/view1_frontal.jpg,33,0,0,0,present
+Consolidation,Consolidation/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00237/study2/view1_frontal.jpg,33,0,0,0,present
+Edema,Edema/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00003/study1/view1_frontal.jpg,41,0,0,0,present
+Edema,Edema/002_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study10/view1_frontal.jpg,19,1,0,0,present
+Edema,Edema/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study11/view1_frontal.jpg,19,1,0,0,present
+Edema,Edema/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study12/view1_frontal.jpg,19,1,0,0,present
+Edema,Edema/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00015/study1/view1_frontal.jpg,76,1,0,0,present
+Edema,Edema/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00015/study2/view1_frontal.jpg,76,1,0,0,present
+Edema,Edema/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00017/study2/view1_frontal.jpg,56,1,0,0,present
+Edema,Edema/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00031/study1/view1_frontal.jpg,88,0,0,0,present
+Edema,Edema/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study1/view1_frontal.jpg,37,1,0,1,present
+Edema,Edema/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00043/study2/view1_frontal.jpg,42,0,0,0,present
+Edema,Edema/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00043/study3/view1_frontal.jpg,42,0,0,0,present
+Edema,Edema/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study7/view1_frontal.jpg,49,1,0,1,present
+Edema,Edema/013_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study6/view1_frontal.jpg,49,1,0,1,present
+Edema,Edema/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study2/view1_frontal.jpg,49,1,0,0,present
+Edema,Edema/015_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study1/view1_frontal.jpg,49,1,0,0,present
+Edema,Edema/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00046/study4/view1_frontal.jpg,90,1,0,0,present
+Edema,Edema/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00047/study1/view1_frontal.jpg,64,0,0,0,present
+Edema,Edema/018_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00047/study2/view1_frontal.jpg,64,0,0,0,present
+Edema,Edema/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00049/study3/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00056/study4/view1_frontal.jpg,88,0,0,0,present
+Edema,Edema/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00061/study1/view1_frontal.jpg,90,0,0,0,present
+Edema,Edema/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00061/study3/view1_frontal.jpg,90,0,0,0,present
+Edema,Edema/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00061/study5/view1_frontal.jpg,90,0,0,0,present
+Edema,Edema/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00063/study2/view1_frontal.jpg,69,1,0,0,present
+Edema,Edema/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00063/study4/view1_frontal.jpg,70,1,0,0,present
+Edema,Edema/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study1/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study2/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study37/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study30/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study29/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study18/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study34/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study5/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study13/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/035_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study20/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study4/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/037_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study28/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study12/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study38/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/040_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study40/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/041_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study39/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study3/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study35/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study10/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/045_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study16/view1_frontal.jpg,63,0,0,0,present
+Edema,Edema/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00072/study2/view1_frontal.jpg,29,1,0,0,present
+Edema,Edema/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00080/study2/view1_frontal.jpg,75,0,0,0,present
+Edema,Edema/048_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00080/study4/view1_frontal.jpg,75,0,0,0,present
+Edema,Edema/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00080/study1/view1_frontal.jpg,75,0,0,0,present
+Edema,Edema/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00080/study5/view1_frontal.jpg,75,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00007/study2/view1_frontal.jpg,69,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/002_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study9/view1_frontal.jpg,19,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study3/view1_frontal.jpg,46,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00046/study1/view1_frontal.jpg,86,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00063/study1/view1_frontal.jpg,69,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study47/view1_frontal.jpg,63,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study6/view1_frontal.jpg,63,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study12/view1_frontal.jpg,63,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study45/view1_frontal.jpg,63,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00078/study1/view1_frontal.jpg,25,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00098/study3/view1_frontal.jpg,53,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00100/study10/view1_frontal.jpg,64,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/013_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00114/study11/view1_frontal.jpg,55,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00121/study1/view1_frontal.jpg,68,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/015_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00128/study21/view1_frontal.jpg,61,1,0,1,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00128/study17/view1_frontal.jpg,59,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00136/study1/view1_frontal.jpg,90,0,0,1,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/018_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00140/study10/view1_frontal.jpg,66,1,0,1,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00142/study7/view1_frontal.jpg,62,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study4/view1_frontal.jpg,52,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study5/view1_frontal.jpg,52,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study1/view1_frontal.jpg,52,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study7/view1_frontal.jpg,53,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study8/view1_frontal.jpg,53,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00197/study1/view1_frontal.jpg,24,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00201/study1/view1_frontal.jpg,45,0,0,1,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00204/study5/view1_frontal.jpg,61,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00208/study1/view1_frontal.jpg,68,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00217/study2/view1_frontal.jpg,47,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00221/study8/view1_frontal.jpg,46,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00221/study6/view1_frontal.jpg,46,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00237/study3/view1_frontal.jpg,33,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00249/study2/view1_frontal.jpg,61,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00249/study9/view1_frontal.jpg,61,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/035_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00260/study1/view1_frontal.jpg,69,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00264/study1/view1_frontal.jpg,48,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/037_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00273/study1/view1_frontal.jpg,79,0,0,1,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00280/study3/view1_frontal.jpg,56,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00285/study1/view1_frontal.jpg,40,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/040_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00291/study2/view1_frontal.jpg,82,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/041_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00307/study1/view1_frontal.jpg,52,0,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00310/study6/view1_frontal.jpg,24,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00310/study7/view1_frontal.jpg,24,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00314/study21/view1_frontal.jpg,57,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/045_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00314/study22/view1_frontal.jpg,57,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00321/study1/view1_frontal.jpg,22,0,0,1,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00321/study2/view1_frontal.jpg,25,0,0,1,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/048_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00323/study1/view1_frontal.jpg,38,0,0,1,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00326/study18/view1_frontal.jpg,59,1,0,0,present
+Enlarged Cardiomediastinum,Enlarged_Cardiomediastinum/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00326/study17/view1_frontal.jpg,59,1,0,0,present
+Fracture,Fracture/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00002/study2/view1_frontal.jpg,87,1,0,0,present
+Fracture,Fracture/002_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00002/study1/view1_frontal.jpg,83,1,0,0,present
+Fracture,Fracture/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00016/study1/view1_frontal.jpg,54,1,0,1,present
+Fracture,Fracture/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00020/study1/view1_frontal.jpg,63,0,0,0,present
+Fracture,Fracture/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study1/view1_frontal.jpg,59,0,0,1,present
+Fracture,Fracture/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study3/view1_frontal.jpg,37,1,0,0,present
+Fracture,Fracture/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study9/view1_frontal.jpg,37,1,0,0,present
+Fracture,Fracture/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00040/study1/view1_frontal.jpg,69,0,0,0,present
+Fracture,Fracture/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00051/study1/view1_frontal.jpg,63,0,0,1,present
+Fracture,Fracture/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00058/study1/view1_frontal.jpg,65,0,0,1,present
+Fracture,Fracture/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study19/view1_frontal.jpg,63,0,0,0,present
+Fracture,Fracture/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study22/view1_frontal.jpg,63,0,0,0,present
+Fracture,Fracture/013_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study23/view1_frontal.jpg,63,0,0,0,present
+Fracture,Fracture/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00084/study1/view1_frontal.jpg,22,0,0,0,present
+Fracture,Fracture/015_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00090/study1/view1_frontal.jpg,23,0,0,1,present
+Fracture,Fracture/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00109/study2/view1_frontal.jpg,51,0,0,1,present
+Fracture,Fracture/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00109/study3/view1_frontal.jpg,51,0,0,0,present
+Fracture,Fracture/018_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00118/study1/view1_frontal.jpg,21,0,0,0,present
+Fracture,Fracture/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00118/study2/view1_frontal.jpg,21,0,0,0,present
+Fracture,Fracture/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00119/study1/view1_frontal.jpg,40,1,0,0,present
+Fracture,Fracture/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00127/study1/view1_frontal.jpg,40,0,0,0,present
+Fracture,Fracture/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00128/study14/view1_frontal.jpg,59,1,0,1,present
+Fracture,Fracture/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00128/study12/view1_frontal.jpg,59,1,0,1,present
+Fracture,Fracture/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00128/study11/view1_frontal.jpg,59,1,0,0,present
+Fracture,Fracture/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study5/view1_frontal.jpg,52,0,0,0,present
+Fracture,Fracture/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study1/view1_frontal.jpg,52,0,0,0,present
+Fracture,Fracture/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study6/view1_frontal.jpg,53,0,0,0,present
+Fracture,Fracture/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study7/view1_frontal.jpg,53,0,0,0,present
+Fracture,Fracture/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study11/view1_frontal.jpg,53,0,0,0,present
+Fracture,Fracture/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study13/view1_frontal.jpg,53,0,0,0,present
+Fracture,Fracture/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study8/view1_frontal.jpg,53,0,0,0,present
+Fracture,Fracture/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study9/view1_frontal.jpg,53,0,0,0,present
+Fracture,Fracture/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00147/study12/view1_frontal.jpg,53,0,0,0,present
+Fracture,Fracture/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00151/study3/view1_frontal.jpg,82,0,0,1,present
+Fracture,Fracture/035_view2_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00151/study3/view2_frontal.jpg,82,0,0,1,present
+Fracture,Fracture/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00158/study1/view1_frontal.jpg,86,0,0,1,present
+Fracture,Fracture/037_view2_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00158/study1/view2_frontal.jpg,86,0,0,1,present
+Fracture,Fracture/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00164/study1/view1_frontal.jpg,47,0,0,1,present
+Fracture,Fracture/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00208/study4/view1_frontal.jpg,69,0,0,1,present
+Fracture,Fracture/040_view2_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00208/study4/view2_frontal.jpg,69,0,0,1,present
+Fracture,Fracture/041_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00227/study1/view1_frontal.jpg,56,1,0,1,present
+Fracture,Fracture/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00229/study1/view1_frontal.jpg,89,0,0,0,present
+Fracture,Fracture/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00231/study1/view1_frontal.jpg,65,1,0,1,present
+Fracture,Fracture/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00266/study1/view1_frontal.jpg,85,1,0,0,present
+Fracture,Fracture/045_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00294/study9/view1_frontal.jpg,35,1,0,0,present
+Fracture,Fracture/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00294/study8/view1_frontal.jpg,35,1,0,0,present
+Fracture,Fracture/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00294/study12/view1_frontal.jpg,36,1,0,0,present
+Fracture,Fracture/048_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00300/study1/view1_frontal.jpg,31,0,0,0,present
+Fracture,Fracture/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00343/study1/view1_frontal.jpg,42,0,0,0,present
+Fracture,Fracture/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00347/study4/view1_frontal.jpg,73,0,0,0,present
+Lung Lesion,Lung_Lesion/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study1/view1_frontal.jpg,46,1,0,1,present
+Lung Lesion,Lung_Lesion/002_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study4/view1_frontal.jpg,50,1,0,0,present
+Lung Lesion,Lung_Lesion/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study3/view1_frontal.jpg,46,1,0,0,present
+Lung Lesion,Lung_Lesion/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study2/view1_frontal.jpg,46,1,0,0,present
+Lung Lesion,Lung_Lesion/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study9/view1_frontal.jpg,67,0,0,1,present
+Lung Lesion,Lung_Lesion/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00035/study1/view1_frontal.jpg,60,0,0,1,present
+Lung Lesion,Lung_Lesion/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00063/study1/view1_frontal.jpg,69,1,0,0,present
+Lung Lesion,Lung_Lesion/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00065/study1/view1_frontal.jpg,66,0,0,1,present
+Lung Lesion,Lung_Lesion/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00067/study3/view1_frontal.jpg,56,1,0,1,present
+Lung Lesion,Lung_Lesion/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00067/study4/view1_frontal.jpg,56,1,0,0,present
+Lung Lesion,Lung_Lesion/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00081/study2/view1_frontal.jpg,51,0,0,1,present
+Lung Lesion,Lung_Lesion/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00081/study1/view1_frontal.jpg,50,0,0,0,present
+Lung Lesion,Lung_Lesion/013_view2_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00081/study1/view2_frontal.jpg,50,0,0,0,present
+Lung Lesion,Lung_Lesion/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00101/study2/view1_frontal.jpg,50,0,0,1,present
+Lung Lesion,Lung_Lesion/015_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00114/study4/view1_frontal.jpg,55,0,0,0,present
+Lung Lesion,Lung_Lesion/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00125/study1/view1_frontal.jpg,63,0,0,1,present
+Lung Lesion,Lung_Lesion/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00128/study1/view1_frontal.jpg,59,1,0,1,present
+Lung Lesion,Lung_Lesion/018_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00129/study1/view1_frontal.jpg,85,1,0,0,present
+Lung Lesion,Lung_Lesion/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00132/study2/view1_frontal.jpg,61,1,0,1,present
+Lung Lesion,Lung_Lesion/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00137/study2/view1_frontal.jpg,69,1,0,0,present
+Lung Lesion,Lung_Lesion/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00140/study12/view1_frontal.jpg,67,1,0,0,present
+Lung Lesion,Lung_Lesion/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00142/study4/view1_frontal.jpg,62,0,0,0,present
+Lung Lesion,Lung_Lesion/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00157/study1/view1_frontal.jpg,61,1,0,1,present
+Lung Lesion,Lung_Lesion/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00165/study2/view1_frontal.jpg,44,1,0,1,present
+Lung Lesion,Lung_Lesion/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00168/study1/view1_frontal.jpg,29,0,0,1,present
+Lung Lesion,Lung_Lesion/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00171/study1/view1_frontal.jpg,90,0,0,0,present
+Lung Lesion,Lung_Lesion/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00179/study1/view1_frontal.jpg,58,0,0,0,present
+Lung Lesion,Lung_Lesion/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00179/study2/view1_frontal.jpg,58,0,0,0,present
+Lung Lesion,Lung_Lesion/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00186/study1/view1_frontal.jpg,80,0,0,0,present
+Lung Lesion,Lung_Lesion/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00210/study10/view1_frontal.jpg,49,0,0,1,present
+Lung Lesion,Lung_Lesion/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00225/study1/view1_frontal.jpg,28,0,0,1,present
+Lung Lesion,Lung_Lesion/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00236/study2/view1_frontal.jpg,90,1,0,0,present
+Lung Lesion,Lung_Lesion/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00249/study4/view1_frontal.jpg,61,1,0,0,present
+Lung Lesion,Lung_Lesion/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00255/study1/view1_frontal.jpg,48,1,0,0,present
+Lung Lesion,Lung_Lesion/035_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00255/study2/view1_frontal.jpg,48,1,0,0,present
+Lung Lesion,Lung_Lesion/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00255/study7/view1_frontal.jpg,48,1,0,0,present
+Lung Lesion,Lung_Lesion/037_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00255/study14/view1_frontal.jpg,48,1,0,0,present
+Lung Lesion,Lung_Lesion/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00255/study13/view1_frontal.jpg,48,1,0,0,present
+Lung Lesion,Lung_Lesion/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00255/study4/view1_frontal.jpg,48,1,0,0,present
+Lung Lesion,Lung_Lesion/040_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00255/study9/view1_frontal.jpg,48,1,0,0,present
+Lung Lesion,Lung_Lesion/041_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00255/study10/view1_frontal.jpg,48,1,0,0,present
+Lung Lesion,Lung_Lesion/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00274/study1/view1_frontal.jpg,55,1,0,1,present
+Lung Lesion,Lung_Lesion/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00291/study2/view1_frontal.jpg,82,0,0,0,present
+Lung Lesion,Lung_Lesion/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00294/study9/view1_frontal.jpg,35,1,0,0,present
+Lung Lesion,Lung_Lesion/045_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00298/study1/view1_frontal.jpg,50,1,0,1,present
+Lung Lesion,Lung_Lesion/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00309/study1/view1_frontal.jpg,70,0,0,1,present
+Lung Lesion,Lung_Lesion/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00309/study2/view1_frontal.jpg,70,0,0,0,present
+Lung Lesion,Lung_Lesion/048_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00346/study5/view1_frontal.jpg,76,1,0,1,present
+Lung Lesion,Lung_Lesion/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00370/study1/view1_frontal.jpg,49,0,0,0,present
+Lung Lesion,Lung_Lesion/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00380/study1/view1_frontal.jpg,42,0,0,0,present
+Lung Opacity,Lung_Opacity/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00002/study2/view1_frontal.jpg,87,1,0,0,present
+Lung Opacity,Lung_Opacity/002_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00002/study1/view1_frontal.jpg,83,1,0,0,present
+Lung Opacity,Lung_Opacity/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00007/study1/view1_frontal.jpg,69,0,0,0,present
+Lung Opacity,Lung_Opacity/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00007/study2/view1_frontal.jpg,69,0,0,0,present
+Lung Opacity,Lung_Opacity/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00008/study1/view1_frontal.jpg,81,0,0,0,present
+Lung Opacity,Lung_Opacity/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00008/study2/view1_frontal.jpg,81,0,0,0,present
+Lung Opacity,Lung_Opacity/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study1/view1_frontal.jpg,19,1,0,0,present
+Lung Opacity,Lung_Opacity/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study5/view1_frontal.jpg,19,1,0,0,present
+Lung Opacity,Lung_Opacity/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study7/view1_frontal.jpg,19,1,0,0,present
+Lung Opacity,Lung_Opacity/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study4/view1_frontal.jpg,19,1,0,0,present
+Lung Opacity,Lung_Opacity/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study2/view1_frontal.jpg,19,1,0,0,present
+Lung Opacity,Lung_Opacity/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study10/view1_frontal.jpg,19,1,0,0,present
+Lung Opacity,Lung_Opacity/013_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study11/view1_frontal.jpg,19,1,0,0,present
+Lung Opacity,Lung_Opacity/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study8/view1_frontal.jpg,19,1,0,0,present
+Lung Opacity,Lung_Opacity/015_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study3/view1_frontal.jpg,19,1,0,0,present
+Lung Opacity,Lung_Opacity/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study6/view1_frontal.jpg,19,1,0,0,present
+Lung Opacity,Lung_Opacity/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00015/study1/view1_frontal.jpg,76,1,0,0,present
+Lung Opacity,Lung_Opacity/018_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00016/study1/view1_frontal.jpg,54,1,0,1,present
+Lung Opacity,Lung_Opacity/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00018/study1/view1_frontal.jpg,44,0,0,1,present
+Lung Opacity,Lung_Opacity/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study4/view1_frontal.jpg,50,1,0,0,present
+Lung Opacity,Lung_Opacity/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study2/view1_frontal.jpg,46,1,0,0,present
+Lung Opacity,Lung_Opacity/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00022/study2/view1_frontal.jpg,55,1,0,1,present
+Lung Opacity,Lung_Opacity/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study4/view1_frontal.jpg,62,0,0,1,present
+Lung Opacity,Lung_Opacity/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study11/view1_frontal.jpg,68,0,0,1,present
+Lung Opacity,Lung_Opacity/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study10/view1_frontal.jpg,68,0,0,1,present
+Lung Opacity,Lung_Opacity/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study8/view1_frontal.jpg,67,0,0,1,present
+Lung Opacity,Lung_Opacity/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study9/view1_frontal.jpg,67,0,0,1,present
+Lung Opacity,Lung_Opacity/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study3/view1_frontal.jpg,62,0,0,0,present
+Lung Opacity,Lung_Opacity/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study7/view1_frontal.jpg,67,0,0,0,present
+Lung Opacity,Lung_Opacity/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00024/study1/view1_frontal.jpg,78,1,0,0,present
+Lung Opacity,Lung_Opacity/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00025/study2/view1_frontal.jpg,64,0,0,1,present
+Lung Opacity,Lung_Opacity/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00027/study1/view1_frontal.jpg,56,0,0,1,present
+Lung Opacity,Lung_Opacity/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00029/study1/view1_frontal.jpg,37,1,0,0,present
+Lung Opacity,Lung_Opacity/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00031/study1/view1_frontal.jpg,88,0,0,0,present
+Lung Opacity,Lung_Opacity/035_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00031/study2/view1_frontal.jpg,88,0,0,0,present
+Lung Opacity,Lung_Opacity/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00034/study1/view1_frontal.jpg,45,0,0,0,present
+Lung Opacity,Lung_Opacity/037_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00035/study2/view1_frontal.jpg,60,0,0,1,present
+Lung Opacity,Lung_Opacity/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00036/study1/view1_frontal.jpg,63,0,0,0,present
+Lung Opacity,Lung_Opacity/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00038/study1/view1_frontal.jpg,78,0,0,0,present
+Lung Opacity,Lung_Opacity/040_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00038/study2/view1_frontal.jpg,78,0,0,0,present
+Lung Opacity,Lung_Opacity/041_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00038/study3/view1_frontal.jpg,78,0,0,0,present
+Lung Opacity,Lung_Opacity/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study8/view1_frontal.jpg,37,1,0,0,present
+Lung Opacity,Lung_Opacity/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study4/view1_frontal.jpg,37,1,0,0,present
+Lung Opacity,Lung_Opacity/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study7/view1_frontal.jpg,37,1,0,0,present
+Lung Opacity,Lung_Opacity/045_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study9/view1_frontal.jpg,37,1,0,0,present
+Lung Opacity,Lung_Opacity/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study6/view1_frontal.jpg,37,1,0,0,present
+Lung Opacity,Lung_Opacity/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study5/view1_frontal.jpg,37,1,0,0,present
+Lung Opacity,Lung_Opacity/048_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00043/study2/view1_frontal.jpg,42,0,0,0,present
+Lung Opacity,Lung_Opacity/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00043/study3/view1_frontal.jpg,42,0,0,0,present
+Lung Opacity,Lung_Opacity/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study7/view1_frontal.jpg,49,1,0,1,present
+No Finding,No_Finding/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00001/study1/view1_frontal.jpg,68,1,0,0,present
+No Finding,No_Finding/002_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00004/study1/view1_frontal.jpg,20,1,0,1,present
+No Finding,No_Finding/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00005/study1/view1_frontal.jpg,33,0,0,1,present
+No Finding,No_Finding/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00006/study1/view1_frontal.jpg,42,1,0,0,present
+No Finding,No_Finding/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00010/study1/view1_frontal.jpg,50,1,0,1,present
+No Finding,No_Finding/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00013/study1/view1_frontal.jpg,36,0,0,1,present
+No Finding,No_Finding/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00017/study1/view1_frontal.jpg,56,1,0,0,present
+No Finding,No_Finding/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00021/study1/view1_frontal.jpg,36,1,0,1,present
+No Finding,No_Finding/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study5/view1_frontal.jpg,63,0,0,1,present
+No Finding,No_Finding/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00025/study1/view1_frontal.jpg,64,0,0,1,present
+No Finding,No_Finding/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00030/study1/view1_frontal.jpg,74,0,0,0,present
+No Finding,No_Finding/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00032/study1/view1_frontal.jpg,63,0,0,1,present
+No Finding,No_Finding/013_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00043/study1/view1_frontal.jpg,38,0,0,1,present
+No Finding,No_Finding/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00049/study1/view1_frontal.jpg,63,0,0,0,present
+No Finding,No_Finding/015_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00050/study1/view1_frontal.jpg,62,0,0,1,present
+No Finding,No_Finding/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00054/study1/view1_frontal.jpg,63,1,0,1,present
+No Finding,No_Finding/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00055/study1/view1_frontal.jpg,43,1,0,0,present
+No Finding,No_Finding/018_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00057/study1/view1_frontal.jpg,48,1,0,0,present
+No Finding,No_Finding/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00057/study2/view1_frontal.jpg,48,1,0,0,present
+No Finding,No_Finding/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00060/study1/view1_frontal.jpg,44,1,0,1,present
+No Finding,No_Finding/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00066/study1/view1_frontal.jpg,61,0,0,1,present
+No Finding,No_Finding/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00070/study1/view1_frontal.jpg,42,0,0,1,present
+No Finding,No_Finding/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00071/study1/view1_frontal.jpg,35,0,0,1,present
+No Finding,No_Finding/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00072/study1/view1_frontal.jpg,29,1,0,1,present
+No Finding,No_Finding/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00077/study1/view1_frontal.jpg,65,1,0,1,present
+No Finding,No_Finding/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00079/study1/view1_frontal.jpg,43,0,0,1,present
+No Finding,No_Finding/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00082/study1/view1_frontal.jpg,18,0,0,1,present
+No Finding,No_Finding/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00084/study2/view1_frontal.jpg,22,0,0,1,present
+No Finding,No_Finding/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00089/study1/view1_frontal.jpg,62,1,0,1,present
+No Finding,No_Finding/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00096/study1/view1_frontal.jpg,68,0,0,1,present
+No Finding,No_Finding/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00097/study1/view1_frontal.jpg,71,0,0,1,present
+No Finding,No_Finding/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00099/study1/view1_frontal.jpg,25,0,0,1,present
+No Finding,No_Finding/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00102/study1/view1_frontal.jpg,55,0,0,0,present
+No Finding,No_Finding/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00102/study2/view1_frontal.jpg,55,0,0,0,present
+No Finding,No_Finding/035_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00105/study1/view1_frontal.jpg,60,0,0,0,present
+No Finding,No_Finding/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00106/study1/view1_frontal.jpg,46,0,0,1,present
+No Finding,No_Finding/037_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00107/study1/view1_frontal.jpg,41,1,0,0,present
+No Finding,No_Finding/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00110/study1/view1_frontal.jpg,74,1,0,0,present
+No Finding,No_Finding/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00111/study3/view1_frontal.jpg,72,1,0,0,present
+No Finding,No_Finding/040_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00116/study2/view1_frontal.jpg,49,1,0,1,present
+No Finding,No_Finding/041_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00120/study1/view1_frontal.jpg,68,1,0,0,present
+No Finding,No_Finding/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00123/study2/view1_frontal.jpg,65,1,0,1,present
+No Finding,No_Finding/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00123/study3/view1_frontal.jpg,65,1,0,0,present
+No Finding,No_Finding/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00124/study6/view1_frontal.jpg,45,1,0,0,present
+No Finding,No_Finding/045_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00126/study1/view1_frontal.jpg,58,1,0,0,present
+No Finding,No_Finding/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00128/study22/view1_frontal.jpg,61,1,0,0,present
+No Finding,No_Finding/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00135/study4/view1_frontal.jpg,60,0,0,0,present
+No Finding,No_Finding/048_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00137/study3/view1_frontal.jpg,71,1,0,1,present
+No Finding,No_Finding/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00138/study2/view1_frontal.jpg,61,0,0,0,present
+No Finding,No_Finding/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00140/study8/view1_frontal.jpg,66,1,0,0,present
+Pleural Effusion,Pleural_Effusion/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00008/study1/view1_frontal.jpg,81,0,0,0,present
+Pleural Effusion,Pleural_Effusion/002_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00008/study2/view1_frontal.jpg,81,0,0,0,present
+Pleural Effusion,Pleural_Effusion/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study2/view1_frontal.jpg,19,1,0,0,present
+Pleural Effusion,Pleural_Effusion/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study10/view1_frontal.jpg,19,1,0,0,present
+Pleural Effusion,Pleural_Effusion/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study9/view1_frontal.jpg,19,1,0,0,present
+Pleural Effusion,Pleural_Effusion/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study11/view1_frontal.jpg,19,1,0,0,present
+Pleural Effusion,Pleural_Effusion/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study12/view1_frontal.jpg,19,1,0,0,present
+Pleural Effusion,Pleural_Effusion/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00012/study3/view1_frontal.jpg,61,1,0,1,present
+Pleural Effusion,Pleural_Effusion/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00018/study1/view1_frontal.jpg,44,0,0,1,present
+Pleural Effusion,Pleural_Effusion/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study4/view1_frontal.jpg,50,1,0,0,present
+Pleural Effusion,Pleural_Effusion/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study3/view1_frontal.jpg,46,1,0,0,present
+Pleural Effusion,Pleural_Effusion/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00022/study2/view1_frontal.jpg,55,1,0,1,present
+Pleural Effusion,Pleural_Effusion/013_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00022/study1/view1_frontal.jpg,55,1,0,0,present
+Pleural Effusion,Pleural_Effusion/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study4/view1_frontal.jpg,62,0,0,1,present
+Pleural Effusion,Pleural_Effusion/015_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study11/view1_frontal.jpg,68,0,0,1,present
+Pleural Effusion,Pleural_Effusion/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study2/view1_frontal.jpg,62,0,0,1,present
+Pleural Effusion,Pleural_Effusion/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study10/view1_frontal.jpg,68,0,0,1,present
+Pleural Effusion,Pleural_Effusion/018_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study8/view1_frontal.jpg,67,0,0,1,present
+Pleural Effusion,Pleural_Effusion/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study6/view1_frontal.jpg,67,0,0,1,present
+Pleural Effusion,Pleural_Effusion/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study9/view1_frontal.jpg,67,0,0,1,present
+Pleural Effusion,Pleural_Effusion/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study3/view1_frontal.jpg,62,0,0,0,present
+Pleural Effusion,Pleural_Effusion/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study7/view1_frontal.jpg,67,0,0,0,present
+Pleural Effusion,Pleural_Effusion/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00025/study2/view1_frontal.jpg,64,0,0,1,present
+Pleural Effusion,Pleural_Effusion/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00031/study3/view1_frontal.jpg,89,0,0,0,present
+Pleural Effusion,Pleural_Effusion/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00038/study1/view1_frontal.jpg,78,0,0,0,present
+Pleural Effusion,Pleural_Effusion/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00038/study2/view1_frontal.jpg,78,0,0,0,present
+Pleural Effusion,Pleural_Effusion/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00038/study3/view1_frontal.jpg,78,0,0,0,present
+Pleural Effusion,Pleural_Effusion/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study8/view1_frontal.jpg,37,1,0,0,present
+Pleural Effusion,Pleural_Effusion/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study1/view1_frontal.jpg,37,1,0,1,present
+Pleural Effusion,Pleural_Effusion/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study4/view1_frontal.jpg,37,1,0,0,present
+Pleural Effusion,Pleural_Effusion/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study7/view1_frontal.jpg,37,1,0,0,present
+Pleural Effusion,Pleural_Effusion/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study5/view1_frontal.jpg,37,1,0,0,present
+Pleural Effusion,Pleural_Effusion/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study6/view1_frontal.jpg,49,1,0,1,present
+Pleural Effusion,Pleural_Effusion/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study2/view1_frontal.jpg,49,1,0,0,present
+Pleural Effusion,Pleural_Effusion/035_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study3/view1_frontal.jpg,49,1,0,0,present
+Pleural Effusion,Pleural_Effusion/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study4/view1_frontal.jpg,49,1,0,0,present
+Pleural Effusion,Pleural_Effusion/037_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00046/study3/view1_frontal.jpg,90,1,0,1,present
+Pleural Effusion,Pleural_Effusion/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00047/study4/view1_frontal.jpg,64,0,0,0,present
+Pleural Effusion,Pleural_Effusion/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00047/study5/view1_frontal.jpg,64,0,0,0,present
+Pleural Effusion,Pleural_Effusion/040_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00052/study1/view1_frontal.jpg,72,1,0,1,present
+Pleural Effusion,Pleural_Effusion/041_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00056/study4/view1_frontal.jpg,88,0,0,0,present
+Pleural Effusion,Pleural_Effusion/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00056/study3/view1_frontal.jpg,88,0,0,0,present
+Pleural Effusion,Pleural_Effusion/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00057/study3/view1_frontal.jpg,48,1,0,0,present
+Pleural Effusion,Pleural_Effusion/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00061/study2/view1_frontal.jpg,90,0,0,1,present
+Pleural Effusion,Pleural_Effusion/045_view2_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00061/study2/view2_frontal.jpg,90,0,0,1,present
+Pleural Effusion,Pleural_Effusion/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00061/study1/view1_frontal.jpg,90,0,0,0,present
+Pleural Effusion,Pleural_Effusion/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00061/study3/view1_frontal.jpg,90,0,0,0,present
+Pleural Effusion,Pleural_Effusion/048_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00061/study4/view1_frontal.jpg,90,0,0,0,present
+Pleural Effusion,Pleural_Effusion/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00061/study5/view1_frontal.jpg,90,0,0,0,present
+Pleural Effusion,Pleural_Effusion/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00062/study1/view1_frontal.jpg,66,0,0,0,present
+Pleural Other,Pleural_Other/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00016/study1/view1_frontal.jpg,54,1,0,1,present
+Pleural Other,Pleural_Other/002_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study7/view1_frontal.jpg,67,0,0,0,present
+Pleural Other,Pleural_Other/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study10/view1_frontal.jpg,38,1,0,0,present
+Pleural Other,Pleural_Other/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study2/view1_frontal.jpg,37,1,0,0,present
+Pleural Other,Pleural_Other/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00075/study2/view1_frontal.jpg,80,1,0,0,present
+Pleural Other,Pleural_Other/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00075/study1/view1_frontal.jpg,79,1,0,0,present
+Pleural Other,Pleural_Other/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00075/study3/view1_frontal.jpg,80,1,0,0,present
+Pleural Other,Pleural_Other/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00103/study2/view1_frontal.jpg,67,0,0,1,present
+Pleural Other,Pleural_Other/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00108/study1/view1_frontal.jpg,85,0,0,1,present
+Pleural Other,Pleural_Other/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00122/study3/view1_frontal.jpg,72,1,0,1,present
+Pleural Other,Pleural_Other/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00134/study2/view1_frontal.jpg,71,0,0,0,present
+Pleural Other,Pleural_Other/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00139/study4/view1_frontal.jpg,63,0,0,1,present
+Pleural Other,Pleural_Other/013_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00139/study1/view1_frontal.jpg,55,0,0,0,present
+Pleural Other,Pleural_Other/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00140/study3/view1_frontal.jpg,62,1,0,1,present
+Pleural Other,Pleural_Other/015_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00161/study1/view1_frontal.jpg,80,0,0,1,present
+Pleural Other,Pleural_Other/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00206/study1/view1_frontal.jpg,57,0,0,1,present
+Pleural Other,Pleural_Other/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00221/study11/view1_frontal.jpg,46,1,0,1,present
+Pleural Other,Pleural_Other/018_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00221/study12/view1_frontal.jpg,46,1,0,1,present
+Pleural Other,Pleural_Other/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00221/study13/view1_frontal.jpg,47,1,0,0,present
+Pleural Other,Pleural_Other/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00246/study2/view1_frontal.jpg,90,1,0,1,present
+Pleural Other,Pleural_Other/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00249/study1/view1_frontal.jpg,61,1,0,1,present
+Pleural Other,Pleural_Other/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00249/study9/view1_frontal.jpg,61,1,0,0,present
+Pleural Other,Pleural_Other/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00249/study8/view1_frontal.jpg,61,1,0,0,present
+Pleural Other,Pleural_Other/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00255/study14/view1_frontal.jpg,48,1,0,0,present
+Pleural Other,Pleural_Other/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00323/study1/view1_frontal.jpg,38,0,0,1,present
+Pleural Other,Pleural_Other/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00355/study1/view1_frontal.jpg,69,0,0,1,present
+Pleural Other,Pleural_Other/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00397/study4/view1_frontal.jpg,70,0,0,1,present
+Pleural Other,Pleural_Other/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00463/study1/view1_frontal.jpg,47,0,0,0,present
+Pleural Other,Pleural_Other/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00537/study4/view1_frontal.jpg,55,0,0,1,present
+Pleural Other,Pleural_Other/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00541/study8/view1_frontal.jpg,88,0,0,1,present
+Pleural Other,Pleural_Other/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00541/study7/view1_frontal.jpg,88,0,0,1,present
+Pleural Other,Pleural_Other/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00541/study4/view1_frontal.jpg,88,0,0,1,present
+Pleural Other,Pleural_Other/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00631/study28/view1_frontal.jpg,53,0,0,1,present
+Pleural Other,Pleural_Other/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00652/study2/view1_frontal.jpg,29,0,0,0,present
+Pleural Other,Pleural_Other/035_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00666/study1/view1_frontal.jpg,79,0,0,1,present
+Pleural Other,Pleural_Other/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00703/study10/view1_frontal.jpg,58,1,0,0,present
+Pleural Other,Pleural_Other/037_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00710/study1/view1_frontal.jpg,60,0,0,1,present
+Pleural Other,Pleural_Other/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00733/study1/view1_frontal.jpg,82,0,0,1,present
+Pleural Other,Pleural_Other/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00742/study7/view1_frontal.jpg,60,1,0,1,present
+Pleural Other,Pleural_Other/040_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00752/study2/view1_frontal.jpg,83,1,0,0,present
+Pleural Other,Pleural_Other/041_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00769/study1/view1_frontal.jpg,56,1,0,1,present
+Pleural Other,Pleural_Other/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00828/study1/view1_frontal.jpg,90,1,0,0,present
+Pleural Other,Pleural_Other/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00830/study1/view1_frontal.jpg,64,1,0,1,present
+Pleural Other,Pleural_Other/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00846/study3/view1_frontal.jpg,70,0,0,1,present
+Pleural Other,Pleural_Other/045_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00855/study1/view1_frontal.jpg,78,0,0,0,present
+Pleural Other,Pleural_Other/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00865/study12/view1_frontal.jpg,77,1,0,1,present
+Pleural Other,Pleural_Other/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00870/study1/view1_frontal.jpg,66,0,0,1,present
+Pleural Other,Pleural_Other/048_view2_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00870/study1/view2_frontal.jpg,66,0,0,1,present
+Pleural Other,Pleural_Other/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00896/study2/view1_frontal.jpg,54,1,0,1,present
+Pleural Other,Pleural_Other/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00899/study1/view1_frontal.jpg,69,0,0,1,present
+Pneumonia,Pneumonia/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00085/study1/view1_frontal.jpg,88,0,0,0,present
+Pneumonia,Pneumonia/002_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00086/study1/view1_frontal.jpg,77,1,0,0,present
+Pneumonia,Pneumonia/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00112/study1/view1_frontal.jpg,35,0,0,1,present
+Pneumonia,Pneumonia/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00114/study15/view1_frontal.jpg,55,0,0,0,present
+Pneumonia,Pneumonia/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00122/study5/view1_frontal.jpg,72,1,0,0,present
+Pneumonia,Pneumonia/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00155/study6/view1_frontal.jpg,70,1,0,0,present
+Pneumonia,Pneumonia/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00161/study1/view1_frontal.jpg,80,0,0,1,present
+Pneumonia,Pneumonia/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00171/study3/view1_frontal.jpg,90,0,0,0,present
+Pneumonia,Pneumonia/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00171/study5/view1_frontal.jpg,90,0,0,0,present
+Pneumonia,Pneumonia/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00172/study5/view1_frontal.jpg,36,0,0,0,present
+Pneumonia,Pneumonia/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00225/study1/view1_frontal.jpg,28,0,0,1,present
+Pneumonia,Pneumonia/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00232/study1/view1_frontal.jpg,48,1,0,1,present
+Pneumonia,Pneumonia/013_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00237/study1/view1_frontal.jpg,33,0,0,0,present
+Pneumonia,Pneumonia/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00237/study2/view1_frontal.jpg,33,0,0,0,present
+Pneumonia,Pneumonia/015_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00237/study18/view1_frontal.jpg,33,0,0,0,present
+Pneumonia,Pneumonia/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00240/study1/view1_frontal.jpg,42,1,0,1,present
+Pneumonia,Pneumonia/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00251/study1/view1_frontal.jpg,62,0,0,0,present
+Pneumonia,Pneumonia/018_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00261/study5/view1_frontal.jpg,90,0,0,0,present
+Pneumonia,Pneumonia/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00262/study3/view1_frontal.jpg,31,1,0,1,present
+Pneumonia,Pneumonia/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00286/study1/view1_frontal.jpg,69,1,0,0,present
+Pneumonia,Pneumonia/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00287/study1/view1_frontal.jpg,55,0,0,0,present
+Pneumonia,Pneumonia/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00314/study25/view1_frontal.jpg,58,1,0,0,present
+Pneumonia,Pneumonia/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00323/study1/view1_frontal.jpg,38,0,0,1,present
+Pneumonia,Pneumonia/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00326/study10/view1_frontal.jpg,59,1,0,0,present
+Pneumonia,Pneumonia/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00374/study1/view1_frontal.jpg,72,1,0,0,present
+Pneumonia,Pneumonia/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00378/study1/view1_frontal.jpg,54,0,0,0,present
+Pneumonia,Pneumonia/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00391/study1/view1_frontal.jpg,58,0,0,0,present
+Pneumonia,Pneumonia/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00394/study1/view1_frontal.jpg,56,0,0,0,present
+Pneumonia,Pneumonia/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00403/study2/view1_frontal.jpg,80,0,0,0,present
+Pneumonia,Pneumonia/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00404/study1/view1_frontal.jpg,61,0,0,1,present
+Pneumonia,Pneumonia/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00421/study2/view1_frontal.jpg,79,0,0,1,present
+Pneumonia,Pneumonia/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00437/study1/view1_frontal.jpg,75,1,0,0,present
+Pneumonia,Pneumonia/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00448/study1/view1_frontal.jpg,69,1,0,0,present
+Pneumonia,Pneumonia/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00473/study4/view1_frontal.jpg,44,0,0,0,present
+Pneumonia,Pneumonia/035_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00491/study1/view1_frontal.jpg,90,1,0,0,present
+Pneumonia,Pneumonia/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00497/study2/view1_frontal.jpg,36,1,0,0,present
+Pneumonia,Pneumonia/037_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00504/study7/view1_frontal.jpg,73,0,0,1,present
+Pneumonia,Pneumonia/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00510/study1/view1_frontal.jpg,67,1,0,1,present
+Pneumonia,Pneumonia/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00516/study2/view1_frontal.jpg,87,0,0,1,present
+Pneumonia,Pneumonia/040_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00545/study1/view1_frontal.jpg,60,0,0,0,present
+Pneumonia,Pneumonia/041_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00616/study1/view1_frontal.jpg,74,0,0,1,present
+Pneumonia,Pneumonia/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00617/study1/view1_frontal.jpg,53,1,0,1,present
+Pneumonia,Pneumonia/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00624/study4/view1_frontal.jpg,41,0,0,0,present
+Pneumonia,Pneumonia/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00627/study9/view1_frontal.jpg,68,1,0,0,present
+Pneumonia,Pneumonia/045_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00632/study1/view1_frontal.jpg,71,0,0,1,present
+Pneumonia,Pneumonia/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00644/study6/view1_frontal.jpg,46,0,0,0,present
+Pneumonia,Pneumonia/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00644/study5/view1_frontal.jpg,46,0,0,0,present
+Pneumonia,Pneumonia/048_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00687/study6/view1_frontal.jpg,57,0,0,1,present
+Pneumonia,Pneumonia/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00687/study4/view1_frontal.jpg,56,0,0,0,present
+Pneumonia,Pneumonia/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00696/study13/view1_frontal.jpg,68,1,0,0,present
+Pneumothorax,Pneumothorax/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00005/study2/view1_frontal.jpg,33,0,0,0,present
+Pneumothorax,Pneumothorax/002_view2_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00005/study2/view2_frontal.jpg,33,0,0,0,present
+Pneumothorax,Pneumothorax/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00007/study1/view1_frontal.jpg,69,0,0,0,present
+Pneumothorax,Pneumothorax/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study5/view1_frontal.jpg,19,1,0,0,present
+Pneumothorax,Pneumothorax/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study4/view1_frontal.jpg,19,1,0,0,present
+Pneumothorax,Pneumothorax/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study3/view1_frontal.jpg,19,1,0,0,present
+Pneumothorax,Pneumothorax/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study6/view1_frontal.jpg,19,1,0,0,present
+Pneumothorax,Pneumothorax/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00019/study4/view1_frontal.jpg,50,1,0,0,present
+Pneumothorax,Pneumothorax/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00020/study1/view1_frontal.jpg,63,0,0,0,present
+Pneumothorax,Pneumothorax/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00022/study2/view1_frontal.jpg,55,1,0,1,present
+Pneumothorax,Pneumothorax/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00022/study1/view1_frontal.jpg,55,1,0,0,present
+Pneumothorax,Pneumothorax/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00025/study2/view1_frontal.jpg,64,0,0,1,present
+Pneumothorax,Pneumothorax/013_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study8/view1_frontal.jpg,37,1,0,0,present
+Pneumothorax,Pneumothorax/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study4/view1_frontal.jpg,37,1,0,0,present
+Pneumothorax,Pneumothorax/015_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study3/view1_frontal.jpg,37,1,0,0,present
+Pneumothorax,Pneumothorax/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study7/view1_frontal.jpg,37,1,0,0,present
+Pneumothorax,Pneumothorax/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study9/view1_frontal.jpg,37,1,0,0,present
+Pneumothorax,Pneumothorax/018_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study6/view1_frontal.jpg,37,1,0,0,present
+Pneumothorax,Pneumothorax/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study5/view1_frontal.jpg,37,1,0,0,present
+Pneumothorax,Pneumothorax/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study2/view1_frontal.jpg,37,1,0,0,present
+Pneumothorax,Pneumothorax/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00040/study1/view1_frontal.jpg,69,0,0,0,present
+Pneumothorax,Pneumothorax/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00048/study1/view1_frontal.jpg,45,1,0,0,present
+Pneumothorax,Pneumothorax/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00055/study2/view1_frontal.jpg,43,1,0,1,present
+Pneumothorax,Pneumothorax/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00055/study3/view1_frontal.jpg,43,1,0,0,present
+Pneumothorax,Pneumothorax/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00057/study3/view1_frontal.jpg,48,1,0,0,present
+Pneumothorax,Pneumothorax/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00069/study16/view1_frontal.jpg,63,0,0,0,present
+Pneumothorax,Pneumothorax/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00078/study1/view1_frontal.jpg,25,0,0,0,present
+Pneumothorax,Pneumothorax/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00078/study2/view1_frontal.jpg,25,0,0,0,present
+Pneumothorax,Pneumothorax/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00078/study3/view1_frontal.jpg,25,0,0,0,present
+Pneumothorax,Pneumothorax/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00078/study9/view1_frontal.jpg,25,0,0,0,present
+Pneumothorax,Pneumothorax/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00078/study6/view1_frontal.jpg,25,0,0,0,present
+Pneumothorax,Pneumothorax/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00078/study8/view1_frontal.jpg,25,0,0,0,present
+Pneumothorax,Pneumothorax/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00078/study5/view1_frontal.jpg,25,0,0,0,present
+Pneumothorax,Pneumothorax/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00078/study7/view1_frontal.jpg,25,0,0,0,present
+Pneumothorax,Pneumothorax/035_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00078/study4/view1_frontal.jpg,25,0,0,0,present
+Pneumothorax,Pneumothorax/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00098/study5/view1_frontal.jpg,53,1,0,0,present
+Pneumothorax,Pneumothorax/037_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00098/study1/view1_frontal.jpg,53,1,0,0,present
+Pneumothorax,Pneumothorax/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00098/study4/view1_frontal.jpg,53,1,0,0,present
+Pneumothorax,Pneumothorax/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00098/study2/view1_frontal.jpg,53,1,0,0,present
+Pneumothorax,Pneumothorax/040_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00098/study3/view1_frontal.jpg,53,1,0,0,present
+Pneumothorax,Pneumothorax/041_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00118/study1/view1_frontal.jpg,21,0,0,0,present
+Pneumothorax,Pneumothorax/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00118/study2/view1_frontal.jpg,21,0,0,0,present
+Pneumothorax,Pneumothorax/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00132/study1/view1_frontal.jpg,61,1,0,0,present
+Pneumothorax,Pneumothorax/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00134/study5/view1_frontal.jpg,71,0,0,1,present
+Pneumothorax,Pneumothorax/045_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00134/study3/view1_frontal.jpg,71,0,0,0,present
+Pneumothorax,Pneumothorax/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00134/study6/view1_frontal.jpg,71,0,0,0,present
+Pneumothorax,Pneumothorax/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00134/study2/view1_frontal.jpg,71,0,0,0,present
+Pneumothorax,Pneumothorax/048_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00137/study1/view1_frontal.jpg,69,1,0,0,present
+Pneumothorax,Pneumothorax/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00137/study2/view1_frontal.jpg,69,1,0,0,present
+Pneumothorax,Pneumothorax/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00140/study3/view1_frontal.jpg,62,1,0,1,present
+Support Devices,Support_Devices/001_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00001/study1/view1_frontal.jpg,68,1,0,0,present
+Support Devices,Support_Devices/002_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00005/study1/view1_frontal.jpg,33,0,0,1,present
+Support Devices,Support_Devices/003_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00007/study1/view1_frontal.jpg,69,0,0,0,present
+Support Devices,Support_Devices/004_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00007/study2/view1_frontal.jpg,69,0,0,0,present
+Support Devices,Support_Devices/005_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00008/study1/view1_frontal.jpg,81,0,0,0,present
+Support Devices,Support_Devices/006_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00008/study2/view1_frontal.jpg,81,0,0,0,present
+Support Devices,Support_Devices/007_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study1/view1_frontal.jpg,19,1,0,0,present
+Support Devices,Support_Devices/008_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study7/view1_frontal.jpg,19,1,0,0,present
+Support Devices,Support_Devices/009_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study4/view1_frontal.jpg,19,1,0,0,present
+Support Devices,Support_Devices/010_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study2/view1_frontal.jpg,19,1,0,0,present
+Support Devices,Support_Devices/011_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study10/view1_frontal.jpg,19,1,0,0,present
+Support Devices,Support_Devices/012_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study9/view1_frontal.jpg,19,1,0,0,present
+Support Devices,Support_Devices/013_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study11/view1_frontal.jpg,19,1,0,0,present
+Support Devices,Support_Devices/014_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study8/view1_frontal.jpg,19,1,0,0,present
+Support Devices,Support_Devices/015_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study12/view1_frontal.jpg,19,1,0,0,present
+Support Devices,Support_Devices/016_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00011/study3/view1_frontal.jpg,19,1,0,0,present
+Support Devices,Support_Devices/017_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00012/study3/view1_frontal.jpg,61,1,0,1,present
+Support Devices,Support_Devices/018_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00012/study2/view1_frontal.jpg,55,1,0,1,present
+Support Devices,Support_Devices/019_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00012/study1/view1_frontal.jpg,55,1,0,1,present
+Support Devices,Support_Devices/020_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00017/study1/view1_frontal.jpg,56,1,0,0,present
+Support Devices,Support_Devices/021_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00017/study2/view1_frontal.jpg,56,1,0,0,present
+Support Devices,Support_Devices/022_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study4/view1_frontal.jpg,62,0,0,1,present
+Support Devices,Support_Devices/023_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study8/view1_frontal.jpg,67,0,0,1,present
+Support Devices,Support_Devices/024_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study9/view1_frontal.jpg,67,0,0,1,present
+Support Devices,Support_Devices/025_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00023/study7/view1_frontal.jpg,67,0,0,0,present
+Support Devices,Support_Devices/026_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00024/study1/view1_frontal.jpg,78,1,0,0,present
+Support Devices,Support_Devices/027_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00029/study1/view1_frontal.jpg,37,1,0,0,present
+Support Devices,Support_Devices/028_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00030/study1/view1_frontal.jpg,74,0,0,0,present
+Support Devices,Support_Devices/029_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00031/study1/view1_frontal.jpg,88,0,0,0,present
+Support Devices,Support_Devices/030_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00033/study1/view1_frontal.jpg,85,1,0,0,present
+Support Devices,Support_Devices/031_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00035/study1/view1_frontal.jpg,60,0,0,1,present
+Support Devices,Support_Devices/032_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00038/study1/view1_frontal.jpg,78,0,0,0,present
+Support Devices,Support_Devices/033_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00038/study2/view1_frontal.jpg,78,0,0,0,present
+Support Devices,Support_Devices/034_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00038/study3/view1_frontal.jpg,78,0,0,0,present
+Support Devices,Support_Devices/035_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study10/view1_frontal.jpg,38,1,0,0,present
+Support Devices,Support_Devices/036_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study4/view1_frontal.jpg,37,1,0,0,present
+Support Devices,Support_Devices/037_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study9/view1_frontal.jpg,37,1,0,0,present
+Support Devices,Support_Devices/038_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study6/view1_frontal.jpg,37,1,0,0,present
+Support Devices,Support_Devices/039_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study5/view1_frontal.jpg,37,1,0,0,present
+Support Devices,Support_Devices/040_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00039/study2/view1_frontal.jpg,37,1,0,0,present
+Support Devices,Support_Devices/041_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00043/study2/view1_frontal.jpg,42,0,0,0,present
+Support Devices,Support_Devices/042_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00043/study3/view1_frontal.jpg,42,0,0,0,present
+Support Devices,Support_Devices/043_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study6/view1_frontal.jpg,49,1,0,1,present
+Support Devices,Support_Devices/044_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study2/view1_frontal.jpg,49,1,0,0,present
+Support Devices,Support_Devices/045_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study3/view1_frontal.jpg,49,1,0,0,present
+Support Devices,Support_Devices/046_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study1/view1_frontal.jpg,49,1,0,0,present
+Support Devices,Support_Devices/047_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00044/study4/view1_frontal.jpg,49,1,0,0,present
+Support Devices,Support_Devices/048_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00045/study1/view1_frontal.jpg,69,1,0,1,present
+Support Devices,Support_Devices/049_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00047/study1/view1_frontal.jpg,64,0,0,0,present
+Support Devices,Support_Devices/050_view1_frontal.jpg,danjacobellis/chexpert,train,CheXpert-v1.0-small/train/patient00047/study2/view1_frontal.jpg,64,0,0,0,present
